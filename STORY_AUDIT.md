@@ -101,3 +101,54 @@ Chelsea 3-0 / 17' / 60' / 82' / 87' (3 outlets agree) · Gambia 1,146,474 and
 9 victims + 7 gunmen (16 total deaths incl. perpetrators) · Fujian 26 =
 22 + 4 · S&P 7,297.07 -1.47%, Nasdaq 24,186.78 -2.37%, Brent $91.63 -1.41% ·
 Tianwen-2 03:59 UTC · Doha 6,750 / 126 · Chess 5.5-3.5, Game 9 = 41 moves.
+
+## Sunday benchmark revision (6 Dec, vs dev leaders doanhung / voryxis / nimble-gecko-23)
+
+The grid was rebuilt against the Sunday-morning leaderboard. Conflicts between
+the three leaders were reconciled from 5-Dec-dated reporting:
+
+- **Reko Diq (story 5)**: attack began night 4-5 Dec. Daytime Saturday figures
+  (5 dead, ~24 hostages, 950 rescued) were superseded Saturday night: siege
+  ended, 7 gunmen killed, 8 hostages murdered (5 Pakistani, 2 South African,
+  1 Australian), 1 soldier dead, 1,000+ evacuated. The "~30 held" version is
+  stale; BLF's "50+ dead" claim is unconfirmed and unused. CONFIRMED.
+- **Fujian (story 6)**: truck-tyre fire Fri 4 Dec 23:50 local trapped a bus.
+  Saturday development: Reuters/CCTV confirmed 26 dead (22 at scene, 4 in
+  hospital), 5 detained, State Council safety committee took over the probe.
+  Framed as SAT UPDATE with the Friday time printed — neither excluded
+  wholesale nor passed off as a Saturday event.
+- **Gaza (story 13)**: Al Jazeera, published 5 Dec: overnight storms flooded
+  12 displacement camps, 4,000+ affected; WHO counted 570 meningitis cases
+  since mid-October (4x last year). Framed as Saturday-reported overnight
+  flooding. REPORTED.
+- **Sydney heat**: peaked Fri 4 Dec (41.1-41.7C, total fire ban); Saturday
+  cooled to 27-28C with no ban. Excluded, named in DATE CHECK.
+- **Bitcoin (story 9)**: verified Saturday crash — $40,833 low on Binance at
+  13:09 UTC Sat 5 Dec, lowest since 26 Jan 2024; ~$3.8B liquidated in 24h
+  (CoinGlass); trigger: 2 Dec NSA/CISA/ONCD post-quantum-crypto statement
+  plus a debunked 4 Dec claim. Index context kept as FRI CLOSE (S&P 7,297.07,
+  -1.47%). CONFIRMED.
+- **Houthi (story 7)**: both leader versions are Saturday events — Riyadh
+  missile + drones intercepted early Sat, Farasan pier hit Sat afternoon
+  (limited damage, no injuries), coalition "decisive response" strikes on
+  Sanaa Sat evening. Sanaa casualty figures (Houthi health ministry: 1 dead
+  at a factory, 1 in Baqim) are unverified and not printed. CONFIRMED.
+- **Ukraine (story 4)**: Reuters 5 Dec — at least 12 killed overnight into
+  Saturday; 123 drones, 25 cruise missiles (all downed), ballistics hit Kyiv
+  and Kaniv (dam road closed); Ukrenergo all-day outage schedules. The
+  "40,500 without heat in Kherson" figure belongs to a Thu/Fri attack and is
+  not used as a Saturday fact.
+- **Hadjar (story 11)**: maiden F1 pole, Abu Dhabi Q3 Sat 5 Dec, 1:23.956,
+  Antonelli +0.117, Verstappen 4th (Formula1.com/FIA). CONFIRMED.
+- **Hormuz (story 10)**: IRGC claimed Sat evening that 5 tankers exploded
+  during ship-to-ship transfers; AP could not verify. UKMTO logged a tanker
+  hit 18 nm east of Fujairah at 04:56 GMT Sat. Printed as CLAIM with the
+  UKMTO fact; the F-16 (fell Fri 4 Dec) stays in DATE CHECK + brief 28.
+- **Briefs 14-29**: Machado convoy stoned Sat in western Venezuela, no
+  injuries (Reuters witness). Greece: myAADE tax portal offline Sat
+  12:45-15:30 for upgrades after a cyberattack detected Thu/Fri (BBC 5 Dec) —
+  framed as Saturday outage, attack dated Thu/Fri in DATE CHECK. Nauru:
+  mandatory HIV-test order effective 1 Dec (gazette), reported Sat 5 Dec
+  03:15 UTC with WHO pushback the same day — effective date in DATE CHECK.
+  SpiceJet pause began Sat (announced Fri), resumes 11 Dec. Chess: Game 9
+  drawn Fri, Sat rest day, Sindarov 5.5-3.5 up.
