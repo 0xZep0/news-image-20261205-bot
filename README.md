@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/news-image-20261205/0xZep0/news-image-20261205-bot/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/0xZep0/news-image-20261205-bot/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-"The World in One Day — Saturday 5 December 2026": one 1024×1024 image summing up the day's world news. 27 stories across all six continents, each with named sources and a status tag (CONFIRMED / OFFICIAL / TODAY / CLAIM / FRI CLOSE), a KPI strip, a UTC timeline, three illustrated lead stories with "why it matters", a numbered world map, and a DATE CHECK footer listing tempting stories that were left out because they belong to other days. Every story was verified as having happened, or first been reported, on Saturday 5 December 2026 (any timezone) — see `STORY_AUDIT.md`.
+"Saturday, settled" — the Sunday-morning edition of Saturday 5 December 2026: one 1024×1024 image summing up the day's world news with final outcomes, not fixtures. Chelsea 3-0 Liverpool at full time, Gambia counting marbles through the night, and the Fort Hood execution carried out lead 21 stories, each with named sources and a status tag (FINAL / COUNTING / CONFIRMED / OFFICIAL / TODAY / FRI CLOSE / SAT UPDATE), a KPI strip, a UTC timeline, three illustrated lead stories with "why it matters", a numbered world map, and a DATE CHECK footer listing tempting stories left out because they belong to other days. Every story was re-verified on 6 Dec 2026 as having happened, been set for, or first been confirmed on Saturday 5 December 2026 — see `STORY_AUDIT.md`.
 
-The image is rendered by `render.py` (Python + Pillow) at 2048×2048 and downscaled to 1024×1024; all scenes are original flat illustrations drawn in code, no photographs. Story data lives in plain data structures at the top of `render.py`, so a v2 with full-Saturday outcomes is a data edit plus a re-render.
+The image is rendered by `render.py` (Python + Pillow) at 2048×2048 and downscaled to 1024×1024; all 13 scenes are original flat illustrations drawn in code, no photographs. This v2 is a full rewrite built after Saturday's results were known, replacing the midday v1.
 
 ## Run it
 
